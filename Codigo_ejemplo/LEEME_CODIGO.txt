@@ -1,0 +1,28 @@
+GUÍAS AMPLIADAS — ARCHIVOS DEL EJEMPLO
+=====================================
+Angular básico:
+  1. Ejecutar ng new inventario-angular --standalone --routing=false --style=css --skip-tests --ssr=false
+  2. Reemplazar src/app/app.ts, app.html, app.css con angular_basico/src/app/*.
+  3. ng serve --open. Los datos de esta guía quedan en memoria.
+
+Flutter básico:
+  1. flutter create inventario_flutter; cd inventario_flutter
+  2. Reemplazar lib/main.dart con flutter_basico/lib/main.dart.
+  3. flutter run -d chrome. Los datos quedan en memoria.
+
+Angular+Node+MySQL:
+  1. Instalar MySQL Server y ejecutar backend_api_mysql/schema.sql con clave personalizada.
+  2. En backend_api_mysql, ejecutar npm install express cors mysql2 dotenv.
+  3. Crear .env desde .env.example, completar y ejecutar npm run dev.
+  4. Crear proyecto Angular y reemplazar src/app con angular_mysql/src/app.
+  5. Ajustar app.config.ts para provideHttpClient() si hace falta.
+  6. ng serve --open. Verificar base en MySQL Workbench.
+
+Flutter+API (opcional):
+  1. flutter create inventario_api; cd inventario_api; flutter pub add http
+  2. Reemplazar lib/main.dart con flutter_api/lib/main.dart.
+  3. flutter run -d chrome --dart-define=API_URL=http://localhost:3000/api/productos
+
+NOTAS: código para desarrollo educativo local, sin autenticación pública. No subir .env.
+Para Android emulador, utilizar http://10.0.2.2:3000; para dispositivos físicos,
+configurar red local y protecciones adecuadas. Compilaciones móviles requieren SDK y firma.

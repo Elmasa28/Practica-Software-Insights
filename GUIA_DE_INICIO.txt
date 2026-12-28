@@ -1,0 +1,14 @@
+MATERIALES PARA LA CLASE — DICIEMBRE 2026
+
+1) 01_Practicas_Angular_Desde_Cero_Ampliadas.docx
+   Seis prácticas: instalación, proyecto, componentes, señales, formularios, inventario.
+2) 02_Practicas_Flutter_Desde_Cero_Multiplataforma.docx
+   Siete prácticas: instalación, Dart, widgets, estado, formularios, pruebas, compilación.
+3) 03_Practicas_Angular_Node_MySQL_Detalladas.docx
+   Seis prácticas: MySQL, SQL, Node, API REST, integración Angular y pruebas.
+
+El ZIP trae ejemplos de código en Codigo_ejemplo/ (plantillas para copiar a
+proyectos NUEVOS de Angular y Flutter; no incluye node_modules ni SDK).
+Requisitos: Node.js LTS, npm, Angular CLI, Flutter SDK, VS Code, MySQL Server.
+NOTA: Flutter puede generar web, Android, iOS y escritorio, pero cada plataforma
+requiere su entorno de compilación correspondiente y firma cuando aplique.

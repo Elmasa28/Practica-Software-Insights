@@ -1,0 +1,7 @@
+.contenedor { max-width: 680px; margin: 2rem auto; font-family: Arial, sans-serif; }
+h1 { color: #164d73; }
+.formulario { display: grid; gap: 12px; margin: 20px 0; }
+label { display: grid; gap: 4px; }
+input { padding: 8px; }
+button { padding: 7px 12px; cursor: pointer; }
+li { margin: 10px 0; }

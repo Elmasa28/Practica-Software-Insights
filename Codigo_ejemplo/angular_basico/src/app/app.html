@@ -1,0 +1,21 @@
+<main class="contenedor">
+  <h1>Inventario escolar</h1>
+  <p>Práctica Angular para principiantes (sin base de datos).</p>
+  <form (ngSubmit)="agregar()" class="formulario">
+    <label>Nombre <input name="nombre" [(ngModel)]="nombre" required></label>
+    <label>Precio <input name="precio" type="number" min="0" step="0.01"
+      [(ngModel)]="precio" required></label>
+    <label>Existencia <input name="existencia" type="number" min="0" step="1"
+      [(ngModel)]="existencia" required></label>
+    <button type="submit">Agregar producto</button>
+  </form>
+  <p role="status">{{ mensaje() }}</p>
+  <h2>Productos ({{ productos().length }})</h2>
+  <ul>
+    @for (p of productos(); track p.id) {
+      <li>{{ p.nombre }} — ${{ p.precio.toFixed(2) }} — {{ p.existencia }} uds.
+        <button type="button" (click)="eliminar(p.id)">Eliminar</button>
+      </li>
+    } @empty { <li>Sin productos registrados</li> }
+  </ul>
+</main>

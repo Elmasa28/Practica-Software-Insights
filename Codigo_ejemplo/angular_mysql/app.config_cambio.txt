@@ -1,0 +1,14 @@
+Archivo generado: src/app/app.config.ts
+
+1) Agrega la importación:
+import { provideHttpClient } from '@angular/common/http';
+
+2) Dentro de `providers: [ ... ]`, agrega `provideHttpClient(),`
+   sin eliminar los demás proveedores (rutas, manejo de errores, etc.).
+
+Ejemplo orientativo:
+export const appConfig: ApplicationConfig = {
+  providers: [provideHttpClient(), ...otrosProveedoresGenerados],
+};
+
+El texto `...otrosProveedoresGenerados` es ilustrativo; no es código para copiar.

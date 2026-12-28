@@ -1,0 +1,20 @@
+### Extensión REST Client de VS Code (opcional)
+GET http://localhost:3000/api/salud
+
+### Listar
+GET http://localhost:3000/api/productos
+
+### Crear
+POST http://localhost:3000/api/productos
+Content-Type: application/json
+
+{"nombre":"Marcador","precio":19.5,"existencia":12}
+
+### Actualizar: ajustar el ID al que se haya creado
+PUT http://localhost:3000/api/productos/1
+Content-Type: application/json
+
+{"nombre":"Marcador azul","precio":20,"existencia":10}
+
+### Eliminar: ajustar ID
+DELETE http://localhost:3000/api/productos/1

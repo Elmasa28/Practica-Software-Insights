@@ -1,0 +1,34 @@
+<main class="contenedor">
+  <h1>Inventario escolar</h1>
+  <p>Angular + Node.js + MySQL</p>
+
+  <form (ngSubmit)="guardar()" class="formulario">
+    <label>Nombre
+      <input name="nombre" [(ngModel)]="nombre" required placeholder="Ej. Cuaderno" />
+    </label>
+    <label>Precio en pesos
+      <input name="precio" type="number" min="0" step="0.01"
+             [(ngModel)]="precio" required />
+    </label>
+    <label>Existencia
+      <input name="existencia" type="number" min="0" step="1"
+             [(ngModel)]="existencia" required />
+    </label>
+    <button type="submit">Registrar producto</button>
+  </form>
+
+  <p class="aviso">{{ mensaje() }}</p>
+  <button type="button" (click)="cargar()">Actualizar listado</button>
+
+  <h2>Productos registrados</h2>
+  <ul>
+    @for (p of productos(); track p.id) {
+      <li>
+        <span>{{ p.nombre }} — ${{ p.precio.toFixed(2) }} — {{ p.existencia }} unidades</span>
+        <button type="button" (click)="eliminar(p.id)">Eliminar</button>
+      </li>
+    } @empty {
+      <li>No hay productos registrados todavía.</li>
+    }
+  </ul>
+</main>
